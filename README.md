@@ -2,9 +2,9 @@
 
 **Sneha Sahu · 202401100400188 · SSED (AI316B) · ESE Set B**
 
-[ssed_ese_sneha branch](https://github.com/188Sneha/SSED-ESE-Set-B/tree/ssed_ese_sneha) · [Original question paper](EXAM.md) · [CI runs](https://github.com/188Sneha/SSED-ESE-Set-B/actions) · [Evidence](screenshots/)
+[ssed_ese_sneha branch](https://github.com/188Sneha/SSED-ESE-Set-B/tree/ssed_ese_sneha) · [Current Set B instructions and marking scheme](EXAM.md) · [CI runs](https://github.com/188Sneha/SSED-ESE-Set-B/actions) · [Evidence](screenshots/)
 
-Campus Eats serves a three-item menu. Angular sends the selected item to Spring Boot, which inserts a JSON record into MySQL before returning a demo order ID. The menu is static. Orders survive database pod replacement. The PR to atindeRR/master awaits student approval.
+Campus Eats serves a three-item menu. Angular sends the selected item to Spring Boot, which inserts a JSON record into MySQL before returning a demo order ID. The menu is static. Orders survive database pod replacement. [Pull request #12](https://github.com/atindeRR/SSED-ESE-Set-B/pull/12) targets atindeRR/master.
 
 ```mermaid
 flowchart LR
